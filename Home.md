@@ -14,7 +14,7 @@
 
 * **Engaging Rigidbody objects as floating platforms** --> the Rigidbody component allows realistic physical interactions between two objects, but said objects completely fall apart when interacting with the player character. The temporary solution is to remove the Rigidbody component right after impact.
 
-* **Transfering different variables and their values between scripts ** --> The provided solution was a pretty rigid system, but workable nonetheless.
+* **Transfering different variables and their values between scripts** --> The provided solution was a pretty rigid system, but workable nonetheless.
 
 * **On platform spawning** --> For now, the floating platforms are stacked into an existing array with predetermined elements. Thus, the platforms don’t stop generating when the player reaches the other side; they stack up on one side instead. Future modifications can use a shorter initial array and add up elements gradually as the player progresses. A distance detector can be used to stop the platforms from spawning.
 
