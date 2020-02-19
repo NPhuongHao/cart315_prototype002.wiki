@@ -1,4 +1,4 @@
-## **Design Question:** How to make the Tetris playground into an immersive environmental space that also engages a moving character?
+## **Design Question:** How to turn the Tetris playground into an immersive environmental space that also engages a moving character?
 
 ### Questions for surveys:
 
